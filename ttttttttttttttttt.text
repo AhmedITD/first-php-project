@@ -1,0 +1,14 @@
+-js-
+FormData() --> formdata object
+fromEntries() --> clear object
+stringify() --> string object (json)
+
+json() --> clear object (from json --> to js object)
+
+-php-
+json_decode() --> (from json --> to php var)
+kaon_encode() --> (form php var --> to json)
+
+2M
+8M  post_max_size
+
